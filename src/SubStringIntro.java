@@ -1,14 +1,17 @@
+/*
+ * Practice: the two forms of String.substring - from an index, and between two
+ * indices.
+ * Correct as written; only formatting and naming were tidied.
+ */
 public class SubStringIntro {
-    public static void main(String[] args)
-    {
-        String name="PowerRangers";
+    public static void main(String[] args) {
+        String name = "PowerRangers";
+        int len = name.length();
 
-        int len=name.length();
+        String fromIndex = name.substring(4);
+        String between = name.substring(2, len);
 
-        String sub=name.substring(4);
-        String sub2=name.substring(2,len);
-
-        System.out.println(sub);
-        System.out.println(sub2);
+        System.out.println(fromIndex);
+        System.out.println(between);
     }
 }
